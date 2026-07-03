@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #09111d 0%, #111d2c 100%);
+    padding: 50px;
+}
+
+ul {
+    margin: 0;
+}
+
+li {
+    list-style: none;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+}
+
+.top-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-lft {
+    width: 65%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.li-sec {
+    display: flex;
+    gap: 100px;
+    align-items: center;
+}
+
+.li-sec li {
+    padding-bottom: 5px;
+    color: #B9C4D3;
+}
+
+ul.product-types {
+    border-left: 1px solid #2B425D;
+    padding-left: 25px;
+}
+
+h1 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 94px;
+    letter-spacing: 0.4px;
+    color: #F5F7FA;
+    font-weight: 500;
+}
+
+h3 {
+    color: #77B8F5;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 2px;
+}
+
+.filter button {
+    display: flex;
+    align-items: center;
+    padding: 16px 30px;
+    border-radius: 20px;
+    font-size: 14px;
+    border: 1px solid #2B425D;
+    gap: 15px;
+    color: #F5F7FA;
+    background-color: #0f1a2b;
+    font-family: "Inter", sans-serif;
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    cursor: pointer;
+}
+
+.filter button i {
+    font-size: 17px;
+}
+
+.li-sec li:nth-child(4) {
+    padding-bottom: 0;
+}
